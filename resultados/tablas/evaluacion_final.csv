@@ -1,0 +1,10 @@
+modelo,zona,n,roc_auc,exactitud,exactitud_balanceada,sensibilidad_pobres
+Línea base,Perú,6741,0.5,0.8189,0.5,0.0
+Línea base,Puno,215,0.5,0.7116,0.5,0.0
+KNN k=15 sin escalar,Perú,6741,0.7865,0.8355,0.6023,0.2367
+KNN k=15 sin escalar,Puno,215,0.6908,0.7163,0.5848,0.2742
+KNN k=105 (pipeline óptimo),Perú,6741,0.8245,0.8303,0.5621,0.1417
+KNN k=105 (pipeline óptimo),Puno,215,0.7791,0.7302,0.561,0.1613
+Regresión logística,Perú,6741,0.8572,0.7594,0.7727,0.7936
+Regresión logística,Puno,215,0.7496,0.5907,0.6692,0.8548
+KNN k=75 entrenado solo con Puno,Puno,215,0.7313,0.7163,0.5512,0.1613
