@@ -20,3 +20,6 @@ venv/
 .positron/
 .DS_Store
 Thumbs.db
+
+# PDF de entrega (se genera con entrega/generar_pdf.py)
+entrega/*.pdf
