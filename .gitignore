@@ -1,0 +1,22 @@
+# Microdatos originales del INEI (pesados): ver data/raw/README.md
+data/raw/*
+!data/raw/README.md
+*.rar
+*.zip
+
+# Material del curso (no se redistribuye)
+DiapositivasPipelines.pdf
+LecturaPreprocesamientodePipelines.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editores
+.vscode/
+.positron/
+.DS_Store
+Thumbs.db
