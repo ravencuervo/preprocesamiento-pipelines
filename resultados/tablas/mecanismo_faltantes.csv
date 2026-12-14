@@ -1,0 +1,10 @@
+variable,n_faltantes,pobreza_con_dato,pobreza_sin_dato,rural_con_dato,rural_sin_dato
+educ_jefe,12,0.181,0.667,0.345,0.083
+tipo_vivienda,369,0.18,0.255,0.348,0.051
+personas_x_hab,369,0.18,0.255,0.348,0.051
+techo,369,0.18,0.255,0.348,0.051
+paredes,369,0.18,0.255,0.348,0.051
+piso,369,0.18,0.255,0.348,0.051
+habitaciones,369,0.18,0.255,0.348,0.051
+combustible,695,0.182,0.117,0.345,0.332
+alquiler_mensual,1329,0.18,0.197,0.347,0.273
