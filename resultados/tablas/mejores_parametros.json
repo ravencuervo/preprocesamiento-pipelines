@@ -1,0 +1,7 @@
+{
+  "parametros": {
+    "modelo__n_neighbors": 105,
+    "prep__num__imputar__strategy": "mean"
+  },
+  "roc_auc_cv": 0.8297
+}

@@ -47,8 +47,8 @@ def barras_comparacion(ax, etiquetas, valores, colores, formato="{:.3f}", refere
     if referencia is not None:
         ax.axhline(referencia, ls=":", lw=2, color=TEXTO)
         if texto_ref:
-            ax.text(len(valores) - 0.5, referencia + 0.01, texto_ref, ha="right", va="bottom",
-                    color=TEXTO)
+            ax.text(len(valores) - 0.5, referencia, "  " + texto_ref, ha="left", va="center",
+                    color=TEXTO, clip_on=False)
     ax.set_ylim(0, max(valores) * 1.18)
     ax.spines["left"].set_visible(False)
     ax.set_yticks([])
