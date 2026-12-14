@@ -16,11 +16,12 @@ import numpy as np
 import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
+from sklearn.model_selection import StratifiedKFold, train_test_split
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-from src.config import ARCHIVO_HOGARES, CATEGORICAS, NUMERICAS, OBJETIVO
+from src.config import ARCHIVO_HOGARES, CATEGORICAS, NUMERICAS, OBJETIVO, SEMILLA
 
 
 def cargar_datos() -> tuple[pd.DataFrame, pd.Series, pd.DataFrame]:
@@ -32,6 +33,15 @@ def cargar_datos() -> tuple[pd.DataFrame, pd.Series, pd.DataFrame]:
         X[col] = texto.astype(object).where(texto.notna(), np.nan)
     y = df[OBJETIVO]
     return X, y, df
+
+
+def dividir(X: pd.DataFrame, y: pd.Series):
+    """Partición única 80/20 estratificada. El 20 % de prueba no se toca hasta el final."""
+    return train_test_split(X, y, test_size=0.2, stratify=y, random_state=SEMILLA)
+
+
+def validacion_cruzada() -> StratifiedKFold:
+    return StratifiedKFold(n_splits=5, shuffle=True, random_state=SEMILLA)
 
 
 def construir_preprocesador(estrategia: str = "median", escalar: bool = True) -> ColumnTransformer:

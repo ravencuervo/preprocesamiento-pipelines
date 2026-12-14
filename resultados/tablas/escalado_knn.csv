@@ -1,0 +1,4 @@
+modelo,roc_auc,roc_auc_de,accuracy,accuracy_de,balanced_accuracy,balanced_accuracy_de
+Línea base (siempre 'no pobre'),0.5,0.0,0.8189,0.0001,0.5,0.0
+KNN sin escalar (x),0.7821,0.0054,0.8292,0.0026,0.59,0.0062
+KNN estandarizado (z),0.8064,0.0028,0.8327,0.0026,0.5957,0.0068
